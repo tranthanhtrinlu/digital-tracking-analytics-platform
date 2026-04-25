@@ -1,0 +1,4 @@
+pandas
+kafka-python
+mysql-connector-python
+cassandra-driver

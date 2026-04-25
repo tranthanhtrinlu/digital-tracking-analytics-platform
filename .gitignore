@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Raw data
+data/raw/
+*.csv
+!data/sample/tracking_sample.csv
+
+# Runtime
+checkpoints/
+logs/
+tmp/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.json
+*.key
+*.pem
